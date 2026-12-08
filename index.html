@@ -562,10 +562,16 @@
             opacity: 0.5;
         }
 
+        .awards-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
         .awards-summary {
-            color: var(--dorado);
+            color: var(--gris);
             font-weight: 500;
-            font-size: 0.95rem;
+            font-size: 0.85rem;
             margin-bottom: 0.5rem;
         }
 
@@ -591,8 +597,11 @@
         }
 
         .awards-subtitle {
-            color: var(--cian);
-            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--dorado);
+            font-size: 0.95rem;
             font-weight: 600;
             letter-spacing: 0.05em;
         }
@@ -667,11 +676,22 @@
             font-size: 0.9em;
         }
 
+        @media (min-width: 900px) {
+            .artists-grid {
+                column-gap: 4.5rem !important;
+            }
+        }
+
         @media (min-width: 640px) {
             .artists-grid {
                 grid-template-rows: repeat(5, auto);
                 grid-auto-flow: column;
                 column-gap: 3rem;
+            }
+
+            .artist-item .artist-name {
+                flex: 0 1 13rem;
+                min-width: 0;
             }
         }
 
@@ -1271,7 +1291,14 @@
                 <h2 id="h2-premios" class="section-title" data-key="awards.title">PREMIOS Y RECONOCIMIENTOS</h2>
                 <!-- Premios en español, escritos fijos para buscadores. Al cambiar de idioma se usan los textos de awardsHTML: si cambias uno, cambia los dos. -->
                 <div class="awards-container" id="awardsContainer">
-<p class="awards-summary">🏆 Cubadisco (2003–2024): más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg><span>Latin Grammy 2006</span></h3>
+<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M7 12a5 5 0 0 1 5-5"/></svg><span>Estados Unidos (2021–2024)</span></h3>
+<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
+<p class="awards-summary">Más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
 <ul class="awards-list">
 <li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
 <li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
@@ -1287,15 +1314,7 @@
 <li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
 <li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
 </ul>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Latin Grammy 2006</h3>
-<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Estados Unidos (2021–2024)</h3>
-<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Cimafunk, «Me voy»</h3>
-<p class="awards-text">Coproducción, mezcla y masterización de la primera versión, incluida en <em>Terapia</em>, nominado a Cubadisco 2018.</p>
+<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominado en 2018. Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</p>
                 </div>
             </div>
         </section>
@@ -1484,7 +1503,14 @@
         // DATOS DE PREMIOS
         // ================================================================
         const awardsHTML = {
-            es: `<p class="awards-summary">🏆 Cubadisco (2003–2024): más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+            es: `<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg><span>Latin Grammy 2006</span></h3>
+<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M7 12a5 5 0 0 1 5-5"/></svg><span>Estados Unidos (2021–2024)</span></h3>
+<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
+<p class="awards-summary">Más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
 <ul class="awards-list">
 <li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
 <li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
@@ -1500,16 +1526,15 @@
 <li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
 <li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
 </ul>
+<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominado en 2018. Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</p>`,
+            en: `<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg><span>Latin Grammy 2006</span></h3>
+<p class="awards-text">I worked closely with David Blanco on the creation of “Cuando me dijiste adiós” and recorded his vocals and the electric guitars for the version with Grupo Compay Segundo, on <em>Siempre Compay</em>, nominated for Best Traditional Tropical Album.</p>
 <div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Latin Grammy 2006</h3>
-<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M7 12a5 5 0 0 1 5-5"/></svg><span>United States (2021–2024)</span></h3>
+<p class="awards-text">Two Gold Discs, one Silver Disc and twice a finalist in the USA Songwriting Competition, with songs mixed and mastered by me.</p>
 <div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Estados Unidos (2021–2024)</h3>
-<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Cimafunk, «Me voy»</h3>
-<p class="awards-text">Coproducción, mezcla y masterización de la primera versión, incluida en <em>Terapia</em>, nominado a Cubadisco 2018.</p>`,
-            en: `<p class="awards-summary">🏆 Cubadisco (2003–2024): more than 30 nominated productions, more than 50 nominations and 15 awards.</p>
+<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
+<p class="awards-summary">More than 30 nominated productions, more than 50 nominations and 15 awards.</p>
 <ul class="awards-list">
 <li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
 <li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
@@ -1525,15 +1550,7 @@
 <li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
 <li><span class="awards-artist">Various artists</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
 </ul>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Latin Grammy 2006</h3>
-<p class="awards-text">I worked closely with David Blanco on the creation of “Cuando me dijiste adiós” and recorded his vocals and the electric guitars for the version with Grupo Compay Segundo, on <em>Siempre Compay</em>, nominated for Best Traditional Tropical Album.</p>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">United States (2021–2024)</h3>
-<p class="awards-text">Two Gold Discs, one Silver Disc and twice a finalist in the USA Songwriting Competition, with songs mixed and mastered by me.</p>
-<div class="awards-section-spacer"></div>
-<h3 class="awards-subtitle">Cimafunk, “Me voy”</h3>
-<p class="awards-text">Co-production, mixing and mastering of the first version, included on <em>Terapia</em>, nominated for Cubadisco 2018.</p>`
+<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominated in 2018. Co-production, mixing and mastering of “Me voy” (first version) and “Paciente”.</p>`
         };
 
         function renderAwards(lang) {
