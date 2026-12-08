@@ -556,123 +556,50 @@
             gap: 0.5rem;
         }
 
-        .award-row {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: baseline;
-            padding: 0.5rem 0;
-            border-bottom: none;
-            transition: all 0.2s ease;
-        }
-
-        .award-row:hover {
-            background: rgba(0, 212, 255, 0.05);
-            padding-left: 0.5rem;
-        }
-
-        .award-year {
-            width: 70px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--cian);
-            flex-shrink: 0;
-        }
-
-        .award-type {
-            width: 240px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            flex-shrink: 0;
-        }
-
-        .award-type.premio {
-            color: var(--dorado);
-        }
-
-        .award-type.nominacion {
-            color: var(--plata);
-        }
-
-        .award-type.disco-oro {
-            color: #ffd700;
-        }
-
-        .award-type.disco-plata {
-            color: #c0c0c0;
-        }
-
-        .award-type.grammy {
-            color: #ff3333;
-        }
-
-        .award-detail {
-            flex: 1;
-            font-size: 0.85rem;
-            color: var(--gris);
-        }
-
-        .award-icon {
-            margin-right: 0.5rem;
-        }
-
         .awards-section-spacer {
-            margin: 0.5rem 0;
+            margin: 0.75rem 0;
             border-top: 1px solid var(--bordes);
             opacity: 0.5;
         }
 
-        .award-row-resumen {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: baseline;
-            padding: 0.5rem 0;
-            transition: all 0.2s ease;
-        }
-
-        .award-row-resumen:hover {
-            background: rgba(0, 212, 255, 0.05);
-            padding-left: 0.5rem;
-        }
-
-        .resumen-year {
-            width: 70px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--cian);
-            flex-shrink: 0;
-        }
-
-        .resumen-text {
-            font-size: 0.8rem;
-            font-weight: 500;
+        .awards-summary {
             color: var(--dorado);
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .awards-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .awards-list li {
+            padding: 0.3rem 0;
+            font-size: 0.85rem;
+            color: var(--gris);
+        }
+
+        .awards-artist {
+            color: var(--cian);
+            font-weight: 600;
+            margin-right: 0.35rem;
+        }
+
+        .awards-year {
+            opacity: 0.7;
+        }
+
+        .awards-subtitle {
+            color: var(--cian);
+            font-size: 0.85rem;
+            font-weight: 600;
             letter-spacing: 0.05em;
         }
 
-        @media (max-width: 768px) {
-            .award-row {
-                flex-direction: column;
-                gap: 0.2rem;
-                padding: 0.6rem 0;
-            }
-
-            .award-year {
-                width: auto;
-            }
-
-            .award-type {
-                width: auto;
-            }
-
-            .award-row-resumen {
-                flex-direction: column;
-                gap: 0.2rem;
-                padding: 0.6rem 0;
-            }
-
-            .resumen-year {
-                width: auto;
-            }
+        .awards-text {
+            font-size: 0.85rem;
+            color: var(--gris);
         }
 
         .artists-grid {
@@ -711,6 +638,41 @@
 
         .artist-item:hover .artist-name {
             color: var(--cian);
+        }
+
+        .artist-item a {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+
+        .artist-item svg {
+            flex-shrink: 0;
+        }
+
+        .artist-cover {
+            width: 56px;
+            height: 56px;
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .artist-name {
+            flex: 1;
+            line-height: 1.45;
+        }
+
+        .artist-album {
+            font-size: 0.9em;
+        }
+
+        @media (min-width: 640px) {
+            .artists-grid {
+                grid-template-rows: repeat(5, auto);
+                grid-auto-flow: column;
+                column-gap: 3rem;
+            }
         }
 
         .gallery-grid {
@@ -1295,20 +1257,10 @@
             <div class="container">
                 <h2 id="h2-sobre" class="section-title" data-key="about.title">SOBRE</h2>
                 <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-                    <p data-key="about.p1" style="color: var(--gris);">Ingeniero de sonido con más de 30 años de
-                        experiencia en Cuba, España, Italia, Canadá y México.</p>
-                    <p data-key="about.p2" style="color: var(--gris);">He trabajado tanto en conciertos y espectáculos
-                        en directo como en estudios de grabación participando en más de 70 fonogramas con artistas de
-                        primer nivel, la familia Milanés (Pablo, Haydée, Suylen, Lynn y Camila), miembros de Buena Vista
-                        Social Club como Omara Portuondo, Eliades Ochoa, estrellas de renombre internacional como
-                        Cimafunk, Leoni Torres, David Blanco, Ruly Herrera y muchos más.</p>
-                    <p data-key="about.p3" style="color: var(--gris);">Vasta experiencia en eventos internacionales como
-                        el Festival del Habano, la Feria Internacional de Turismo de La Habana y Varadero, el Festival
-                        Jazz Plaza. A lo largo de estos años he realizado espectáculos de alto perfil para las cadenas
-                        hoteleras Meliá e Iberostar, además de lugares icónicos como el Cabaret Tropicana, el Gran
-                        Teatro de La Habana, el Cabaret Parisien, y en los Carnavales de La Habana y Santiago de Cuba,
-                        también en los Carnavales de Las Palmas de Gran Canaria, en la sala Arena de Madrid, y en la Luz
-                        de Gas de Barcelona entre muchos más.</p>
+                    <p data-key="about.p1" style="color: var(--gris);">Ingeniero de sonido con más de 30 años de experiencia en estudio y en directo en siete países: Cuba, España, Italia, Canadá, México, Venezuela y Trinidad y Tobago.</p>
+                    <p data-key="about.p2" style="color: var(--gris);">A lo largo de estos años he participado en más de 75 producciones discográficas junto a artistas de primer nivel como la familia Milanés (Pablo, Haydée, Suylen, Lynn y Camila); miembros de Buena Vista Social Club como Omara Portuondo y Eliades Ochoa; y figuras de renombre como David Blanco, Ruly Herrera, Ernesto Blanco, Leoni Torres, Raúl Paz, Cimafunk y muchos más.</p>
+                    <p data-key="about.p3" style="color: var(--gris);">Mi trabajo incluye también el diseño de sonido y la dirección técnica de espectáculos de alto perfil para cadenas hoteleras como Meliá, Iberostar, Gran Caribe e Islazul; eventos internacionales como el Festival del Habano, la Feria Internacional de La Habana, la Feria Internacional de Turismo de Varadero y el Festival Jazz Plaza.</p>
+                    <p data-key="about.p4" style="color: var(--gris);">También he trabajado en escenarios emblemáticos como el Cabaret Tropicana, el Gran Teatro de La Habana, el Cabaret Parisien, la sala Arena de Madrid y la sala Luz de Gas de Barcelona; y en los carnavales de La Habana, de Santiago de Cuba y de Las Palmas de Gran Canaria.</p>
                 </div>
             </div>
         </section>
@@ -1317,117 +1269,34 @@
         <section id="premios" aria-labelledby="h2-premios">
             <div class="container">
                 <h2 id="h2-premios" class="section-title" data-key="awards.title">PREMIOS Y RECONOCIMIENTOS</h2>
-                <!-- Premios en español, escritos fijos para buscadores. El JavaScript los vuelve a dibujar (y los traduce al inglés) desde awardsData. Si cambias un premio, actualiza awardsData Y este bloque. -->
-                <div class="awards-container" id="awardsContainer"><p class="gallery-subtitle" style="margin-top: 0;">🌎 PREMIOS INTERNACIONALES USA</p>
-                <div class="award-row">
-                    <div class="award-year">2006</div>
-                    <div class="award-type grammy">
-                        <span class="award-icon">🏆</span> NOMINACIÓN LATIN GRAMMY
-                    </div>
-                    <div class="award-detail">David Blanco — Cuando me dijiste adiós</div>
+                <!-- Premios en español, escritos fijos para buscadores. Al cambiar de idioma se usan los textos de awardsHTML: si cambias uno, cambia los dos. -->
+                <div class="awards-container" id="awardsContainer">
+<p class="awards-summary">🏆 Cubadisco (2003–2024): más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+<ul class="awards-list">
+<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
+<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
+<li><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
+<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
+<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
+<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
+<li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
+</ul>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Latin Grammy 2006</h3>
+<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Estados Unidos (2021–2024)</h3>
+<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Cimafunk, «Me voy»</h3>
+<p class="awards-text">Coproducción, mezcla y masterización de la primera versión, incluida en <em>Terapia</em>, nominado a Cubadisco 2018.</p>
                 </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2021</div>
-                    <div class="award-type disco-oro">
-                        <span class="award-icon">💿</span> PREMIO DISCO DE ORO
-                    </div>
-                    <div class="award-detail">Festival Las Vegas — Roberto Javier — De nuevo sin ti</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2022</div>
-                    <div class="award-type disco-oro">
-                        <span class="award-icon">💿</span> PREMIO DISCO DE ORO
-                    </div>
-                    <div class="award-detail">Festival California — Roberto Javier — Espérame</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2023</div>
-                    <div class="award-type disco-plata">
-                        <span class="award-icon">💿</span> PREMIO DISCO DE PLATA
-                    </div>
-                    <div class="award-detail">Festival California — Roberto Javier — Siempre te amé</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2024</div>
-                    <div class="award-type nominacion">
-                        <span class="award-icon">🎯</span> FINALISTA USA Songwriting Comp.
-                    </div>
-                    <div class="award-detail">Roberto Javier — Morena</div>
-                </div>
-            <div class="awards-section-spacer"></div><p class="gallery-subtitle">🏆 CUBADISCO Y NOMINACIONES</p>
-                <div class="award-row">
-                    <div class="award-year">2005</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">David Blanco — El Despechao</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2008</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">David Blanco — La Evolución</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2013</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">Hipnosis — Revelation</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2015</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">Adrián Berazaín — Si te hago canción</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2019</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">Orquesta Aragón &amp; Michel Herrera — DVD Aniversario</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2022</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">David Blanco — Feudalismo Moderno</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2023</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">Adrián Berazaín — Julián</div>
-                </div>
-            
-                <div class="award-row">
-                    <div class="award-year">2023</div>
-                    <div class="award-type premio">
-                        <span class="award-icon">🏆</span> PREMIO CUBADISCO
-                    </div>
-                    <div class="award-detail">Ruly Herrera — Fascinantemente Mundo</div>
-                </div>
-            <div class="awards-section-spacer"></div>
-            <div class="award-row-resumen" style="display: flex; flex-wrap: nowrap; align-items: baseline; gap: 0.5rem;">
-                <span style="color: var(--cian); font-weight: 600; font-size: 0.8rem; white-space: nowrap;">📌 2003 - 2024</span>
-                <span style="color: var(--dorado); font-weight: 500; font-size: 0.8rem; letter-spacing: 0.05em;">28 NOMINACIONES A CUBADISCO</span>
-            </div>
-        </div>
             </div>
         </section>
 
@@ -1435,18 +1304,18 @@
         <section id="artistas" aria-labelledby="h2-artistas">
             <div class="container">
                 <h2 id="h2-artistas" class="section-title" data-key="artists.title">ARTISTAS</h2>
-                <!-- Artistas escritos fijos para buscadores. Si cambias la lista, actualiza también la función updateLanguage (artistsGrid). -->
+                <!-- Discos: portada, artista, título y enlace al álbum en Spotify. Las portadas están en la carpeta portadas/. -->
                 <div class="artists-grid" id="artistsGrid">
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/4vOfKh5wz7lTcdqB3EwsC5" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Pablo Milanés</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/1h4iSQAKdvAAm07l6FX6dy" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Omara Portuondo</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/0hXHTWhBUEpkyHJ0GnghEH" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Eliades Ochoa</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/3juGhH98E5I8Y40xsooNUH" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">David Blanco</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/intl-es/artist/1CxXaHfN89N7KqTLD4xoPV" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Ruly Herrera y Real Project</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/28wtFivtmdKxFRfu57AhBe" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Cimafunk</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/7hipjiOrcrv8qHhmacIPwG" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Haydée Milanés</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/1XXUv8GRyRqOXVuDwB5QaS" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Leoni Torres</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/5Wfa2Oms45mkglpZJJUFwX" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Tesis de Menta</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/7acin7k8GzaTVPssseA0yz" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Roberto Javier</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/4hepZ2s5uca77HtLRmnV8I" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/algo-pasa.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Real Project<br><em class="artist-album">Algo pasa</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/3YhHOwQg91d7pli3lpJDRM" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/feudalismo-moderno.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">David Blanco<br><em class="artist-album">Feudalismo moderno</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/0bnldKDpJlwui8PgbCJpft" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/mutacion.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Real Project<br><em class="artist-album">Mutación</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/75lz76gZCUf403eMMGap1X" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/un-viajero-mas.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Ernesto Blanco<br><em class="artist-album">Un viajero más</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/0wKw74nFFoDj2WzqJBAzE7" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/donde-va-la-vida.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Raúl Paz<br><em class="artist-album">Donde va la vida</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/11qB7I59a0o0p2lNdTkwZC" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/terapia.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Cimafunk<br><em class="artist-album">Terapia</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/6zSXr8aI7Gb88WpHrCCuFw" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/luz.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Tesis de Menta<br><em class="artist-album">Luz</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/0WxvL857kfPRH2by1Ot4am" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/latiendo.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Leoni Torres<br><em class="artist-album">Latiendo</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/3YTH4U8b7uHTRjK7MHB0aA" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/la-evolucion.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">David Blanco<br><em class="artist-album">La Evolución</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
+                    <div class="artist-item"><a href="https://open.spotify.com/album/0KC3qiEMMQg1qsCT3SRyxq" target="_blank" rel="noopener noreferrer"><img class="artist-cover" src="portadas/en-vivo.jpg" alt="" width="56" height="56" loading="lazy"><span class="artist-name">Haydée Milanés<br><em class="artist-album">En vivo</em></span><svg aria-label="Spotify" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></a></div>
                 </div>
             </div>
         </section>
@@ -1614,133 +1483,62 @@
         // ================================================================
         // DATOS DE PREMIOS
         // ================================================================
-        const awardsData = {
-            es: {
-                internacionales: [
-                    { year: "2006", type: "grammy", typeText: "NOMINACIÓN LATIN GRAMMY", artist: "David Blanco", album: "Cuando me dijiste adiós" },
-                    { year: "2021", type: "disco-oro", typeText: "PREMIO DISCO DE ORO", artist: "Festival Las Vegas — Roberto Javier", album: "De nuevo sin ti" },
-                    { year: "2022", type: "disco-oro", typeText: "PREMIO DISCO DE ORO", artist: "Festival California — Roberto Javier", album: "Espérame" },
-                    { year: "2023", type: "disco-plata", typeText: "PREMIO DISCO DE PLATA", artist: "Festival California — Roberto Javier", album: "Siempre te amé" },
-                    { year: "2024", type: "nominacion", typeText: "FINALISTA USA Songwriting Comp.", artist: "Roberto Javier", album: "Morena" }
-                ],
-                cubadisco: [
-                    { year: "2005", type: "premio", typeText: "PREMIO CUBADISCO", artist: "David Blanco", album: "El Despechao" },
-                    { year: "2008", type: "premio", typeText: "PREMIO CUBADISCO", artist: "David Blanco", album: "La Evolución" },
-                    { year: "2013", type: "premio", typeText: "PREMIO CUBADISCO", artist: "Hipnosis", album: "Revelation" },
-                    { year: "2015", type: "premio", typeText: "PREMIO CUBADISCO", artist: "Adrián Berazaín", album: "Si te hago canción" },
-                    { year: "2019", type: "premio", typeText: "PREMIO CUBADISCO", artist: "Orquesta Aragón & Michel Herrera", album: "DVD Aniversario" },
-                    { year: "2022", type: "premio", typeText: "PREMIO CUBADISCO", artist: "David Blanco", album: "Feudalismo Moderno" },
-                    { year: "2023", type: "premio", typeText: "PREMIO CUBADISCO", artist: "Adrián Berazaín", album: "Julián" },
-                    { year: "2023", type: "premio", typeText: "PREMIO CUBADISCO", artist: "Ruly Herrera", album: "Fascinantemente Mundo" }
-                ],
-                resumen: { year: "2003 - 2024", text: "28 NOMINACIONES A CUBADISCO" }
-            },
-            en: {
-                internacionales: [
-                    { year: "2006", type: "grammy", typeText: "LATIN GRAMMY NOMINATION", artist: "David Blanco", album: "Cuando me dijiste adiós" },
-                    { year: "2021", type: "disco-oro", typeText: "GOLD DISC AWARD", artist: "Las Vegas Festival — Roberto Javier", album: "De nuevo sin ti" },
-                    { year: "2022", type: "disco-oro", typeText: "GOLD DISC AWARD", artist: "California Festival — Roberto Javier", album: "Espérame" },
-                    { year: "2023", type: "disco-plata", typeText: "SILVER DISC AWARD", artist: "California Festival — Roberto Javier", album: "Siempre te amé" },
-                    { year: "2024", type: "nominacion", typeText: "FINALIST USA Songwriting Comp.", artist: "Roberto Javier", album: "Morena" }
-                ],
-                cubadisco: [
-                    { year: "2005", type: "premio", typeText: "CUBADISCO AWARD", artist: "David Blanco", album: "El Despechao" },
-                    { year: "2008", type: "premio", typeText: "CUBADISCO AWARD", artist: "David Blanco", album: "La Evolución" },
-                    { year: "2013", type: "premio", typeText: "CUBADISCO AWARD", artist: "Hipnosis", album: "Revelation" },
-                    { year: "2015", type: "premio", typeText: "CUBADISCO AWARD", artist: "Adrián Berazaín", album: "Si te hago canción" },
-                    { year: "2019", type: "premio", typeText: "CUBADISCO AWARD", artist: "Orquesta Aragón & Michel Herrera", album: "DVD Aniversario" },
-                    { year: "2022", type: "premio", typeText: "CUBADISCO AWARD", artist: "David Blanco", album: "Feudalismo Moderno" },
-                    { year: "2023", type: "premio", typeText: "CUBADISCO AWARD", artist: "Adrián Berazaín", album: "Julián" },
-                    { year: "2023", type: "premio", typeText: "CUBADISCO AWARD", artist: "Ruly Herrera", album: "Fascinantemente Mundo" }
-                ],
-                resumen: { year: "2003 - 2024", text: "28 CUBADISCO NOMINATIONS" }
-            }
+        const awardsHTML = {
+            es: `<p class="awards-summary">🏆 Cubadisco (2003–2024): más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+<ul class="awards-list">
+<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
+<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
+<li><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
+<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
+<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
+<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
+<li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
+</ul>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Latin Grammy 2006</h3>
+<p class="awards-text">Trabajé a fondo con David Blanco en la creación de «Cuando me dijiste adiós» y grabé su voz y las guitarras eléctricas de la versión con el Grupo Compay Segundo, en <em>Siempre Compay</em>, nominado a Mejor Álbum Tropical Tradicional.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Estados Unidos (2021–2024)</h3>
+<p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Cimafunk, «Me voy»</h3>
+<p class="awards-text">Coproducción, mezcla y masterización de la primera versión, incluida en <em>Terapia</em>, nominado a Cubadisco 2018.</p>`,
+            en: `<p class="awards-summary">🏆 Cubadisco (2003–2024): more than 30 nominated productions, more than 50 nominations and 15 awards.</p>
+<ul class="awards-list">
+<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
+<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
+<li><span class="awards-artist">Orquesta Aragón and Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
+<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
+<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
+<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
+<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
+<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
+<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
+<li><span class="awards-artist">Various artists</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
+</ul>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Latin Grammy 2006</h3>
+<p class="awards-text">I worked closely with David Blanco on the creation of “Cuando me dijiste adiós” and recorded his vocals and the electric guitars for the version with Grupo Compay Segundo, on <em>Siempre Compay</em>, nominated for Best Traditional Tropical Album.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">United States (2021–2024)</h3>
+<p class="awards-text">Two Gold Discs, one Silver Disc and twice a finalist in the USA Songwriting Competition, with songs mixed and mastered by me.</p>
+<div class="awards-section-spacer"></div>
+<h3 class="awards-subtitle">Cimafunk, “Me voy”</h3>
+<p class="awards-text">Co-production, mixing and mastering of the first version, included on <em>Terapia</em>, nominated for Cubadisco 2018.</p>`
         };
-
-        function getIconByType(type) {
-            switch (type) {
-                case 'premio': return '🏆';
-                case 'nominacion': return '🎯';
-                case 'disco-oro': return '💿';
-                case 'disco-plata': return '💿';
-                case 'grammy': return '🏆';
-                default: return '•';
-            }
-        }
-
-        function getTypeClass(type) {
-            switch (type) {
-                case 'premio': return 'premio';
-                case 'nominacion': return 'nominacion';
-                case 'disco-oro': return 'disco-oro';
-                case 'disco-plata': return 'disco-plata';
-                case 'grammy': return 'grammy';
-                default: return '';
-            }
-        }
 
         function renderAwards(lang) {
             const container = document.getElementById('awardsContainer');
-            if (!container) return;
-            const data = awardsData[lang];
-
-            let html = '';
-
-            // Sección 1: Premios Internacionales USA
-            html += `<p class="gallery-subtitle" style="margin-top: 0;">🌎 ${lang === 'es' ? 'PREMIOS INTERNACIONALES USA' : 'USA INTERNATIONAL AWARDS'}</p>`;
-
-            data.internacionales.forEach((award) => {
-                const icon = getIconByType(award.type);
-                const typeClass = getTypeClass(award.type);
-                const albumDisplay = award.album ? ` — ${award.album}` : '';
-                const artistDisplay = award.artist ? award.artist : '';
-                const detailText = artistDisplay + albumDisplay;
-
-                html += `
-                <div class="award-row">
-                    <div class="award-year">${award.year}</div>
-                    <div class="award-type ${typeClass}">
-                        <span class="award-icon">${icon}</span> ${award.typeText}
-                    </div>
-                    <div class="award-detail">${detailText || '—'}</div>
-                </div>
-            `;
-            });
-
-            html += `<div class="awards-section-spacer"></div>`;
-
-            // Sección 2: Cubadisco y Nominaciones
-            html += `<p class="gallery-subtitle">🏆 ${lang === 'es' ? 'CUBADISCO Y NOMINACIONES' : 'CUBADISCO AND NOMINATIONS'}</p>`;
-
-            data.cubadisco.forEach((award) => {
-                const icon = getIconByType(award.type);
-                const typeClass = getTypeClass(award.type);
-                const albumDisplay = award.album ? ` — ${award.album}` : '';
-                const artistDisplay = award.artist ? award.artist : '';
-                const detailText = artistDisplay + albumDisplay;
-
-                html += `
-                <div class="award-row">
-                    <div class="award-year">${award.year}</div>
-                    <div class="award-type ${typeClass}">
-                        <span class="award-icon">${icon}</span> ${award.typeText}
-                    </div>
-                    <div class="award-detail">${detailText || '—'}</div>
-                </div>
-            `;
-            });
-
-            html += `<div class="awards-section-spacer"></div>`;
-
-            // Resumen
-            html += `
-            <div class="award-row-resumen" style="display: flex; flex-wrap: nowrap; align-items: baseline; gap: 0.5rem;">
-                <span style="color: var(--cian); font-weight: 600; font-size: 0.8rem; white-space: nowrap;">📌 ${data.resumen.year}</span>
-                <span style="color: var(--dorado); font-weight: 500; font-size: 0.8rem; letter-spacing: 0.05em;">${data.resumen.text}</span>
-            </div>
-        `;
-
-            container.innerHTML = html;
+            if (container) container.innerHTML = awardsHTML[lang];
         }
 
         // ================================================================
@@ -1755,9 +1553,10 @@
                 "hero.subtitle3": "Soporte Técnico",
                 "hero.location": "Luarca · Asturias · España",
                 "about.title": "SOBRE",
-                "about.p1": "Ingeniero de sonido con más de 30 años de experiencia en Cuba, España, Italia, Canadá y México.",
-                "about.p2": "He trabajado tanto en conciertos y espectáculos en directo como en estudios de grabación participando en más de 70 fonogramas con artistas de primer nivel, la familia Milanés (Pablo, Haydée, Suylen, Lynn y Camila), miembros de Buena Vista Social Club como Omara Portuondo, Eliades Ochoa, estrellas de renombre internacional como Cimafunk, Leoni Torres, David Blanco, Ruly Herrera y muchos más.",
-                "about.p3": "Vasta experiencia en eventos internacionales como el Festival del Habano, la Feria Internacional de Turismo de La Habana y Varadero, el Festival Jazz Plaza. A lo largo de estos años he realizado espectáculos de alto perfil para las cadenas hoteleras Meliá e Iberostar, además de lugares icónicos como el Cabaret Tropicana, el Gran Teatro de La Habana, el Cabaret Parisien, y en los Carnavales de La Habana y Santiago de Cuba, también en los Carnavales de Las Palmas de Gran Canaria, en la sala Arena de Madrid, y en la Luz de Gas de Barcelona entre muchos más.",
+                "about.p1": "Ingeniero de sonido con más de 30 años de experiencia en estudio y en directo en siete países: Cuba, España, Italia, Canadá, México, Venezuela y Trinidad y Tobago.",
+                "about.p2": "A lo largo de estos años he participado en más de 75 producciones discográficas junto a artistas de primer nivel como la familia Milanés (Pablo, Haydée, Suylen, Lynn y Camila); miembros de Buena Vista Social Club como Omara Portuondo y Eliades Ochoa; y figuras de renombre como David Blanco, Ruly Herrera, Ernesto Blanco, Leoni Torres, Raúl Paz, Cimafunk y muchos más.",
+                "about.p3": "Mi trabajo incluye también el diseño de sonido y la dirección técnica de espectáculos de alto perfil para cadenas hoteleras como Meliá, Iberostar, Gran Caribe e Islazul; eventos internacionales como el Festival del Habano, la Feria Internacional de La Habana, la Feria Internacional de Turismo de Varadero y el Festival Jazz Plaza.",
+                "about.p4": "También he trabajado en escenarios emblemáticos como el Cabaret Tropicana, el Gran Teatro de La Habana, el Cabaret Parisien, la sala Arena de Madrid y la sala Luz de Gas de Barcelona; y en los carnavales de La Habana, de Santiago de Cuba y de Las Palmas de Gran Canaria.",
                 "awards.title": "PREMIOS Y RECONOCIMIENTOS",
                 "services.title": "SERVICIOS",
                 "services.item1.title": "Sonido en directo", "services.item1.desc": "Conciertos y Festivales · Actos Institucionales y Protocolarios",
@@ -1769,7 +1568,6 @@
                 "services.item4.title": "Consultoría técnica", "services.item4.desc": "Asesoramiento en equipamiento · Análisis de proyectos de sonorización",
                 "services.item4.full": "Asesoramiento estratégico basado en más de 30 años de experiencia. Evaluación de necesidades acústicas, diseño de sistemas de sonorización para recintos y recomendaciones de equipamiento optimizadas según el presupuesto y el objetivo del proyecto.",
                 "artists.title": "ARTISTAS",
-                "artists.list": ["Pablo Milanés", "Omara Portuondo", "Eliades Ochoa", "David Blanco", "Ruly Herrera y Real Project", "Cimafunk", "Haydée Milanés", "Leoni Torres", "Tesis de Menta", "Roberto Javier"],
                 "gallery.title": "GALERÍA",
                 "gallery.photos.title": "FOTOS",
                 "gallery.videos.title": "VIDEOS",
@@ -1795,9 +1593,10 @@
                 "hero.subtitle3": "Technical Support",
                 "hero.location": "Luarca · Asturias · Spain",
                 "about.title": "ABOUT",
-                "about.p1": "Sound engineer with over 30 years of experience in Cuba, Spain, Italy, Canada, and Mexico.",
-                "about.p2": "I have worked both in live concerts and shows as well as in recording studios, participating in more than 70 phonograms with top-level artists: the Milanés family (Pablo, Haydée, Suylen, Lynn, and Camila), members of Buena Vista Social Club such as Omara Portuondo and Eliades Ochoa, and internationally renowned stars like Cimafunk, Leoni Torres, David Blanco, Ruly Herrera, and many more.",
-                "about.p3": "Extensive experience in international events such as the Habano Festival, the Havana and Varadero International Tourism Fair, and the Jazz Plaza Festival. Over the years, I have performed high-profile shows for Meliá and Iberostar hotel chains, as well as iconic venues such as the Tropicana Cabaret, the Gran Teatro de La Habana, the Cabaret Parisien, the Havana and Santiago de Cuba Carnivals, the Las Palmas de Gran Canaria Carnivals, the Arena de Madrid concert hall, and the Luz de Gas in Barcelona, among many others.",
+                "about.p1": "Sound engineer with over 30 years of experience in the studio and live, in seven countries: Cuba, Spain, Italy, Canada, Mexico, Venezuela and Trinidad and Tobago.",
+                "about.p2": "Over these years I have taken part in more than 75 record productions with top-level artists such as the Milanés family (Pablo, Haydée, Suylen, Lynn and Camila); members of Buena Vista Social Club such as Omara Portuondo and Eliades Ochoa; and renowned names such as David Blanco, Ruly Herrera, Ernesto Blanco, Leoni Torres, Raúl Paz, Cimafunk and many more.",
+                "about.p3": "My work also includes sound design and technical direction of high-profile shows for hotel chains such as Meliá, Iberostar, Gran Caribe and Islazul; and international events such as the Habano Festival, the Havana International Fair, the Varadero International Tourism Fair and the Jazz Plaza Festival.",
+                "about.p4": "I have also worked at landmark venues such as the Tropicana Cabaret, the Gran Teatro de La Habana, the Cabaret Parisien, Sala Arena in Madrid and Sala Luz de Gas in Barcelona; and at the carnivals of Havana, Santiago de Cuba and Las Palmas de Gran Canaria.",
                 "awards.title": "AWARDS & RECOGNITIONS",
                 "services.title": "SERVICES",
                 "services.item1.title": "Live sound", "services.item1.desc": "Concerts and Festivals · Institutional Events and Official Ceremonies",
@@ -1809,7 +1608,6 @@
                 "services.item4.title": "Technical consulting", "services.item4.desc": "Equipment advice · Sound project analysis",
                 "services.item4.full": "Strategic advice based on over 30 years of experience. Evaluation of acoustic needs, design of sound systems for venues, and optimized equipment recommendations according to project budget and objectives.",
                 "artists.title": "ARTISTS",
-                "artists.list": ["Pablo Milanés", "Omara Portuondo", "Eliades Ochoa", "David Blanco", "Ruly Herrera y Real Project", "Cimafunk", "Haydée Milanés", "Leoni Torres", "Tesis de Menta", "Roberto Javier"],
                 "gallery.title": "GALLERY",
                 "gallery.photos.title": "PHOTOS",
                 "gallery.videos.title": "VIDEOS",
@@ -1843,22 +1641,6 @@
                     el.textContent = text;
                 }
             });
-
-            const artistsGrid = document.getElementById('artistsGrid');
-            if (artistsGrid) {
-                artistsGrid.innerHTML = `
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/4vOfKh5wz7lTcdqB3EwsC5" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Pablo Milanés</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/1h4iSQAKdvAAm07l6FX6dy" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Omara Portuondo</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/0hXHTWhBUEpkyHJ0GnghEH" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Eliades Ochoa</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/3juGhH98E5I8Y40xsooNUH" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">David Blanco</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/intl-es/artist/1CxXaHfN89N7KqTLD4xoPV" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Ruly Herrera y Real Project</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/28wtFivtmdKxFRfu57AhBe" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Cimafunk</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/7hipjiOrcrv8qHhmacIPwG" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Haydée Milanés</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/1XXUv8GRyRqOXVuDwB5QaS" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Leoni Torres</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/5Wfa2Oms45mkglpZJJUFwX" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Tesis de Menta</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                    <div class="artist-item"><a href="https://open.spotify.com/artist/7acin7k8GzaTVPssseA0yz" target="_blank" rel="noopener noreferrer" style="color: var(--gris); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.3s ease;"><span class="artist-name" style="transition: color 0.3s ease;">Roberto Javier</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.369-2.102-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
-                `;
-            }
 
             renderAwards(lang);
 
