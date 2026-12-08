@@ -586,13 +586,34 @@
             color: var(--gris);
         }
 
+        .awards-note {
+            display: block;
+            color: var(--gris-oscuro);
+            font-size: 0.8rem;
+        }
+
+        .awards-tag {
+            border: 1px solid var(--gris-oscuro);
+            border-radius: 4px;
+            padding: 0 0.4rem;
+            font-size: 0.7rem;
+            color: var(--plata);
+            white-space: nowrap;
+        }
+
         .awards-artist {
             color: var(--cian);
             font-weight: 600;
             margin-right: 0.35rem;
         }
 
+        .awards-list li {
+            display: flex;
+            gap: 0.75rem;
+        }
+
         .awards-year {
+            flex: 0 0 2.5rem;
             opacity: 0.7;
         }
 
@@ -1298,23 +1319,25 @@
 <p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
 <div class="awards-section-spacer"></div>
 <h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
-<p class="awards-summary">Más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+<p class="awards-summary">15 premios y más de 50 nominaciones.</p>
 <ul class="awards-list">
-<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
-<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
-<li><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
-<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
-<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
-<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
-<li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
+<li><span class="awards-year">2024</span><span><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Santiago Feliú</span> <em>Fascinantemente mundo</em><span class="awards-note">Disco póstumo con varios artistas, producido por Ruly Herrera y Enrique Carballea.</span></span></li>
+<li><span class="awards-year">2022</span><span><span class="awards-artist">David Blanco</span> <em>Feudalismo moderno</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Cimafunk</span> <em>Terapia</em> <span class="awards-tag">Nominado</span><span class="awards-note">Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</span></span></li>
+<li><span class="awards-year">2014</span><span><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Hipnosis</span> <em>Revelation</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Tesis de Menta</span> <em>Luz</em></span></li>
+<li><span class="awards-year">2012</span><span><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em></span></li>
+<li><span class="awards-year">2009</span><span><span class="awards-artist">David Blanco</span> <em>La Evolución</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Warapo</span> <em>Tengo nada</em></span></li>
+<li><span class="awards-year">2005</span><span><span class="awards-artist">David Blanco</span> <em>El Despechao</em></span></li>
 </ul>
-<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominado en 2018. Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</p>
                 </div>
             </div>
         </section>
@@ -1510,23 +1533,25 @@
 <p class="awards-text">Dos Discos de Oro, un Disco de Plata y dos veces finalista del USA Songwriting Competition, con canciones mezcladas y masterizadas por mí.</p>
 <div class="awards-section-spacer"></div>
 <h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
-<p class="awards-summary">Más de 30 producciones nominadas, más de 50 nominaciones y 15 premios.</p>
+<p class="awards-summary">15 premios y más de 50 nominaciones.</p>
 <ul class="awards-list">
-<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
-<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
-<li><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
-<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
-<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
-<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
-<li><span class="awards-artist">Varios artistas</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
-</ul>
-<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominado en 2018. Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</p>`,
+<li><span class="awards-year">2024</span><span><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Santiago Feliú</span> <em>Fascinantemente mundo</em><span class="awards-note">Disco póstumo con varios artistas, producido por Ruly Herrera y Enrique Carballea.</span></span></li>
+<li><span class="awards-year">2022</span><span><span class="awards-artist">David Blanco</span> <em>Feudalismo moderno</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Orquesta Aragón y Michel Herrera</span> <em>En concierto</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Cimafunk</span> <em>Terapia</em> <span class="awards-tag">Nominado</span><span class="awards-note">Coproducción, mezcla y masterización de «Me voy» (primera versión) y «Paciente».</span></span></li>
+<li><span class="awards-year">2014</span><span><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Hipnosis</span> <em>Revelation</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Tesis de Menta</span> <em>Luz</em></span></li>
+<li><span class="awards-year">2012</span><span><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em></span></li>
+<li><span class="awards-year">2009</span><span><span class="awards-artist">David Blanco</span> <em>La Evolución</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Warapo</span> <em>Tengo nada</em></span></li>
+<li><span class="awards-year">2005</span><span><span class="awards-artist">David Blanco</span> <em>El Despechao</em></span></li>
+</ul>`,
             en: `<h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg><span>Latin Grammy 2006</span></h3>
 <p class="awards-text">I worked closely with David Blanco on the creation of “Cuando me dijiste adiós” and recorded his vocals and the electric guitars for the version with Grupo Compay Segundo, on <em>Siempre Compay</em>, nominated for Best Traditional Tropical Album.</p>
 <div class="awards-section-spacer"></div>
@@ -1534,23 +1559,25 @@
 <p class="awards-text">Two Gold Discs, one Silver Disc and twice a finalist in the USA Songwriting Competition, with songs mixed and mastered by me.</p>
 <div class="awards-section-spacer"></div>
 <h3 class="awards-subtitle"><svg class="awards-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v8a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg><span>Cubadisco (2003–2024)</span></h3>
-<p class="awards-summary">More than 30 nominated productions, more than 50 nominations and 15 awards.</p>
+<p class="awards-summary">15 awards and more than 50 nominations.</p>
 <ul class="awards-list">
-<li><span class="awards-artist">David Blanco</span> <em>El Despechao</em> <span class="awards-year">(2005)</span>, <em>La Evolución</em> <span class="awards-year">(2009)</span>, <em>Feudalismo moderno</em> <span class="awards-year">(2022)</span></li>
-<li><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em> <span class="awards-year">(2018)</span></li>
-<li><span class="awards-artist">Orquesta Aragón and Michel Herrera</span> <em>En concierto</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em> <span class="awards-year">(2023)</span></li>
-<li><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em> <span class="awards-year">(2014)</span></li>
-<li><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em> <span class="awards-year">(2012)</span></li>
-<li><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em> <span class="awards-year">(2019)</span></li>
-<li><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Warapo</span> <em>Tengo nada</em> <span class="awards-year">(2008)</span></li>
-<li><span class="awards-artist">Hipnosis</span> <em>Revelation</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Tesis de Menta</span> <em>Luz</em> <span class="awards-year">(2013)</span></li>
-<li><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em> <span class="awards-year">(2024)</span></li>
-<li><span class="awards-artist">Various artists</span> <em>Fascinantemente mundo</em> <span class="awards-year">(2023)</span></li>
-</ul>
-<p class="awards-text"><span class="awards-artist">Cimafunk</span> <em>Terapia</em>, nominated in 2018. Co-production, mixing and mastering of “Me voy” (first version) and “Paciente”.</p>`
+<li><span class="awards-year">2024</span><span><span class="awards-artist">Vicente Trigo</span> <em>El café de los felices</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Adrián Berazaín</span> <em>Julián</em></span></li>
+<li><span class="awards-year">2023</span><span><span class="awards-artist">Santiago Feliú</span> <em>Fascinantemente mundo</em><span class="awards-note">Posthumous album with various artists, produced by Ruly Herrera and Enrique Carballea.</span></span></li>
+<li><span class="awards-year">2022</span><span><span class="awards-artist">David Blanco</span> <em>Feudalismo moderno</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Orquesta Aragón and Michel Herrera</span> <em>En concierto</em></span></li>
+<li><span class="awards-year">2019</span><span><span class="awards-artist">Patricio Amaro</span> <em>De pie frente al camino</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Ernesto Blanco</span> <em>Un viajero más</em></span></li>
+<li><span class="awards-year">2018</span><span><span class="awards-artist">Cimafunk</span> <em>Terapia</em> <span class="awards-tag">Nominee</span><span class="awards-note">Co-production, mixing and mastering of “Me voy” (first version) and “Paciente”.</span></span></li>
+<li><span class="awards-year">2014</span><span><span class="awards-artist">Anima Mundi</span> <em>The Lamplighter</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Hipnosis</span> <em>Revelation</em></span></li>
+<li><span class="awards-year">2013</span><span><span class="awards-artist">Tesis de Menta</span> <em>Luz</em></span></li>
+<li><span class="awards-year">2012</span><span><span class="awards-artist">Extraño Corazón</span> <em>Bitácora</em></span></li>
+<li><span class="awards-year">2009</span><span><span class="awards-artist">David Blanco</span> <em>La Evolución</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Elévense</span> <em>Sobreviviendo</em></span></li>
+<li><span class="awards-year">2008</span><span><span class="awards-artist">Warapo</span> <em>Tengo nada</em></span></li>
+<li><span class="awards-year">2005</span><span><span class="awards-artist">David Blanco</span> <em>El Despechao</em></span></li>
+</ul>`
         };
 
         function renderAwards(lang) {
